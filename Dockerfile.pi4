@@ -1,0 +1,12 @@
+FROM --platform=linux/arm64 alpine:latest
+
+WORKDIR /tmp
+COPY check_python_1.0-1_aarch64_cortex-a72.ipk /tmp/
+
+RUN tar -xvf check_python_1.0-1_aarch64_cortex-a72.ipk && \
+    tar -xvf data.tar.gz && \
+    cp ./usr/bin/check_python /usr/bin/ && \
+    apk update && apk add python3 musl && \
+    ln -sf /usr/bin/python3 /usr/bin/python3.9
+
+CMD ["/bin/sh"]
