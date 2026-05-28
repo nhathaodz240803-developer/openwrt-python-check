@@ -324,4 +324,4 @@ Thứ tự đúng: `build-image` → `all` → `run` → `package`.
 
 ## Link GitHub
 
-https://github.com/tuandat1110/OpenWRT.git
+https://github.com/nhathaodz240803-developer/openwrt-python-check.git
